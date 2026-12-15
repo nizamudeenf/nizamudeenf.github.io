@@ -1,0 +1,2391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Nizamudeen Fassaludeen — Telecom & IT Engineer, Networking Specialist, and AI & Python Enthusiast with 16+ years of experience in Dubai, UAE.">
+  <meta name="theme-color" content="#0B192C">
+  <meta property="og:title" content="Nizamudeen Fassaludeen | Telecom & IT Engineer">
+  <meta property="og:description" content="Experienced Telecom & IT Engineer with 16+ years of expertise in telecommunications infrastructure, enterprise networking, IT systems administration, and emerging AI technologies.">
+  <meta property="og:type" content="website">
+  <title>Nizamudeen Fassaludeen | Telecom & IT Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #FAFAFA;
+      --bg-secondary: #FFFFFF;
+      --bg-subtle: #F2F5F9;
+      --navy-deep: #0B192C;
+      --navy-mid: #162B49;
+      --blue-accent: #1E4E8C;
+      --blue-light: #EBF2FA;
+      --text-primary: #111827;
+      --text-secondary: #4B5563;
+      --text-muted: #6B7280;
+      --border-light: #E5E7EB;
+      --border-subtle: #EEF2F6;
+      --shadow-sm: 0 1px 3px rgba(11, 25, 44, 0.04);
+      --shadow-md: 0 10px 30px -5px rgba(11, 25, 44, 0.06);
+      --shadow-lg: 0 20px 40px -10px rgba(11, 25, 44, 0.09);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --transition-smooth: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      --container-max: 1180px;
+      --nav-height: 76px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--nav-height);
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Ambient Background Grid */
+    .bg-grid-pattern {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: -1;
+      background-image: 
+        linear-gradient(to right, rgba(11, 25, 44, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 25, 44, 0.025) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 20%, #000 30%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 20%, #000 30%, transparent 100%);
+    }
+
+    /* Typography */
+    h1, h2, h3, .serif-heading {
+      font-family: var(--font-serif);
+      color: var(--navy-deep);
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Section Structure */
+    section {
+      padding: 104px 0;
+      position: relative;
+    }
+
+    section:nth-of-type(even) {
+      background-color: var(--bg-secondary);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-header {
+      margin-bottom: 56px;
+      max-width: 720px;
+    }
+
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--blue-accent);
+      margin-bottom: 14px;
+    }
+
+    .section-eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 1.5px;
+      background-color: var(--blue-accent);
+    }
+
+    .section-title {
+      font-size: clamp(2.1rem, 4vw, 3.1rem);
+      letter-spacing: -0.01em;
+      margin-bottom: 18px;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      font-weight: 400;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: var(--nav-height);
+      z-index: 1000;
+      background-color: rgba(250, 250, 250, 0.86);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid transparent;
+      transition: var(--transition-smooth);
+    }
+
+    .navbar.scrolled {
+      background-color: rgba(255, 255, 255, 0.95);
+      border-bottom-color: var(--border-light);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-container {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--navy-deep);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-brand-monogram {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: var(--navy-deep);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      transition: var(--transition-smooth);
+    }
+
+    .nav-brand:hover .nav-brand-monogram {
+      background-color: var(--blue-accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      padding: 6px 0;
+      transition: color 0.25s ease;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 1.5px;
+      background-color: var(--navy-deep);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--navy-deep);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Mobile Hamburger Button */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 1002;
+    }
+
+    .hamburger-lines {
+      width: 24px;
+      height: 16px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hamburger-lines span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--navy-deep);
+      border-radius: 2px;
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-origin: center;
+    }
+
+    .menu-toggle.open .hamburger-lines span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle.open .hamburger-lines span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle.open .hamburger-lines span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* Mobile Drawer */
+    .mobile-menu {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 100%;
+      max-width: 340px;
+      height: 100vh;
+      background-color: var(--bg-secondary);
+      border-left: 1px solid var(--border-light);
+      box-shadow: -15px 0 40px rgba(11, 25, 44, 0.08);
+      padding: 100px 32px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transform: translateX(100%);
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 1001;
+    }
+
+    .mobile-menu.open {
+      transform: translateX(0);
+    }
+
+    .mobile-nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .mobile-nav-link {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--navy-deep);
+      display: inline-block;
+      transition: transform 0.25s ease, color 0.25s ease;
+    }
+
+    .mobile-nav-link:hover,
+    .mobile-nav-link.active {
+      color: var(--blue-accent);
+      transform: translateX(6px);
+    }
+
+    .mobile-menu-footer {
+      border-top: 1px solid var(--border-light);
+      padding-top: 20px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .menu-backdrop {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(11, 25, 44, 0.35);
+      backdrop-filter: blur(2px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+      z-index: 1000;
+    }
+
+    .menu-backdrop.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding-top: calc(var(--nav-height) + 64px);
+      padding-bottom: 96px;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background-color: var(--blue-light);
+      color: var(--navy-deep);
+      border: 1px solid rgba(30, 78, 140, 0.15);
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--blue-accent);
+    }
+
+    .hero-name {
+      font-size: clamp(2.65rem, 5.2vw, 4.35rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--navy-deep);
+      margin-bottom: 12px;
+      line-height: 1.06;
+    }
+
+    .hero-designation {
+      font-family: var(--font-sans);
+      font-size: clamp(1.15rem, 2vw, 1.45rem);
+      font-weight: 600;
+      color: var(--blue-accent);
+      margin-bottom: 8px;
+    }
+
+    .hero-sub-designation {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+      margin-bottom: 26px;
+    }
+
+    .hero-intro {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      max-width: 610px;
+      margin-bottom: 32px;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 38px;
+    }
+
+    .highlight-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      font-size: 0.83rem;
+      font-weight: 500;
+      color: var(--navy-deep);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .highlight-pill svg {
+      width: 15px;
+      height: 15px;
+      color: var(--blue-accent);
+      flex-shrink: 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      border: 1.5px solid transparent;
+    }
+
+    .btn-primary {
+      background-color: var(--navy-deep);
+      color: #FFFFFF;
+      border-color: var(--navy-deep);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--blue-accent);
+      border-color: var(--blue-accent);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px -6px rgba(30, 78, 140, 0.35);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-secondary);
+      color: var(--navy-deep);
+      border-color: var(--border-light);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--navy-deep);
+      background-color: var(--bg-subtle);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Portrait Card */
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .portrait-frame {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, var(--navy-deep) 0%, var(--navy-mid) 60%, var(--blue-accent) 100%);
+      padding: 10px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .portrait-frame::before {
+      content: '';
+      position: absolute;
+      inset: -12px;
+      border: 1px solid rgba(11, 25, 44, 0.12);
+      border-radius: calc(var(--radius-lg) + 8px);
+      pointer-events: none;
+    }
+
+    .portrait-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: calc(var(--radius-lg) - 6px);
+      background: linear-gradient(160deg, #0E213B 0%, #17345C 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 32px 24px;
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .portrait-inner::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.08) 0%, transparent 55%);
+      pointer-events: none;
+    }
+
+    .portrait-monogram-circle {
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 3.1rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: #FFFFFF;
+      margin-bottom: 24px;
+      box-shadow: inset 0 0 24px rgba(255, 255, 255, 0.05);
+    }
+
+    .portrait-caption-name {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 6px;
+    }
+
+    .portrait-caption-role {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 20px;
+    }
+
+    .portrait-meta-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    /* Focus Section Grid */
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .focus-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .focus-card:hover {
+      border-color: rgba(30, 78, 140, 0.35);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .focus-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background-color: var(--blue-light);
+      color: var(--navy-deep);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      transition: var(--transition-smooth);
+    }
+
+    .focus-card:hover .focus-icon {
+      background-color: var(--navy-deep);
+      color: #FFFFFF;
+    }
+
+    .focus-card h3 {
+      font-family: var(--font-sans);
+      font-size: 1.12rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--navy-deep);
+    }
+
+    .focus-card p {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* Skills Section */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    .skill-category-card {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      transition: var(--transition-smooth);
+    }
+
+    .skill-category-card:hover {
+      border-color: rgba(30, 78, 140, 0.3);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .skill-category-card.featured-ai {
+      grid-column: 1 / -1;
+      background: linear-gradient(to right, #F7FAFE, #FFFFFF);
+      border-color: rgba(30, 78, 140, 0.25);
+    }
+
+    .skill-cat-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .skill-cat-title {
+      font-family: var(--font-sans);
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--navy-deep);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .skill-cat-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background-color: var(--blue-light);
+      color: var(--blue-accent);
+      letter-spacing: 0.04em;
+    }
+
+    .skill-cat-desc {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin-bottom: 22px;
+      max-width: 820px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-tag {
+      padding: 7px 14px;
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      transition: var(--transition-smooth);
+    }
+
+    .skill-tag:hover {
+      border-color: var(--blue-accent);
+      color: var(--blue-accent);
+      background-color: var(--blue-light);
+      transform: translateY(-1px);
+    }
+
+    /* Education & Credentials Grid */
+    .two-col-editorial {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .edu-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .edu-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--navy-deep);
+      border-radius: var(--radius-md);
+      padding: 26px 28px;
+      transition: var(--transition-smooth);
+    }
+
+    .edu-card:hover {
+      border-left-color: var(--blue-accent);
+      box-shadow: var(--shadow-md);
+      transform: translateX(4px);
+    }
+
+    .edu-degree {
+      font-family: var(--font-sans);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--navy-deep);
+      margin-bottom: 6px;
+    }
+
+    .edu-stream {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .cert-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .cert-item {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      transition: var(--transition-smooth);
+    }
+
+    .cert-item:hover {
+      border-color: rgba(30, 78, 140, 0.35);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cert-name {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--navy-deep);
+    }
+
+    .cert-status {
+      flex-shrink: 0;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background-color: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-light);
+    }
+
+    .cert-status.credential {
+      background-color: var(--blue-light);
+      color: var(--blue-accent);
+      border-color: rgba(30, 78, 140, 0.2);
+    }
+
+    /* Work Domains Section */
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .work-card {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      transition: var(--transition-smooth);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .work-card:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+
+    .work-card:hover {
+      border-color: rgba(30, 78, 140, 0.35);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .work-number {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--blue-accent);
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .work-card h3 {
+      font-family: var(--font-sans);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy-deep);
+      margin-bottom: 10px;
+    }
+
+    .work-card p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.68;
+    }
+
+    /* Career Vertical Timeline */
+    .timeline {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      padding-left: 36px;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 8px;
+      bottom: 8px;
+      left: 7px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--navy-deep), var(--blue-accent), var(--border-light));
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 44px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-marker {
+      position: absolute;
+      left: -36px;
+      top: 6px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background-color: var(--bg-secondary);
+      border: 3px solid var(--navy-deep);
+      box-shadow: 0 0 0 4px var(--bg-primary);
+      transition: var(--transition-smooth);
+    }
+
+    .timeline-item:first-child .timeline-marker {
+      background-color: var(--blue-accent);
+      border-color: var(--blue-accent);
+    }
+
+    .timeline-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition-smooth);
+    }
+
+    .timeline-card:hover {
+      border-color: rgba(30, 78, 140, 0.35);
+      box-shadow: var(--shadow-md);
+    }
+
+    .timeline-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .timeline-company {
+      font-family: var(--font-sans);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--navy-deep);
+      margin-bottom: 4px;
+    }
+
+    .timeline-role {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--blue-accent);
+    }
+
+    .timeline-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+    }
+
+    .timeline-date {
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background-color: var(--blue-light);
+      color: var(--navy-deep);
+    }
+
+    .timeline-location {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .timeline-duties {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 24px;
+    }
+
+    .timeline-duties li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .timeline-duties li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--blue-accent);
+      opacity: 0.75;
+    }
+
+    /* Profile & Languages Grid */
+    .strengths-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px 28px;
+      margin-bottom: 56px;
+    }
+
+    .strength-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 18px 20px;
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      transition: var(--transition-smooth);
+    }
+
+    .strength-item:hover {
+      border-color: rgba(30, 78, 140, 0.3);
+      transform: translateX(3px);
+    }
+
+    .strength-check {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: var(--blue-light);
+      color: var(--blue-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .strength-text {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .languages-panel {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 32px;
+    }
+
+    .languages-title {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      color: var(--navy-deep);
+      margin-bottom: 20px;
+    }
+
+    .languages-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .lang-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 18px 20px;
+      transition: var(--transition-smooth);
+    }
+
+    .lang-card:hover {
+      border-color: var(--blue-accent);
+    }
+
+    .lang-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--navy-deep);
+      margin-bottom: 4px;
+    }
+
+    .lang-level {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    /* Contact Section */
+    .contact-wrapper {
+      background-color: var(--navy-deep);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 64px 56px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .contact-wrapper::before {
+      content: '';
+      position: absolute;
+      top: -40%;
+      right: -15%;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(30, 78, 140, 0.45) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #93C5FD;
+      margin-bottom: 14px;
+    }
+
+    .contact-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.3rem, 4.2vw, 3.25rem);
+      color: #FFFFFF;
+      margin-bottom: 18px;
+    }
+
+    .contact-desc {
+      font-size: 1.02rem;
+      color: rgba(255, 255, 255, 0.82);
+      line-height: 1.7;
+      margin-bottom: 34px;
+      max-width: 520px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn-contact-light {
+      background-color: #FFFFFF;
+      color: var(--navy-deep);
+      border-color: #FFFFFF;
+    }
+
+    .btn-contact-light:hover {
+      background-color: #EBF2FA;
+      transform: translateY(-2px);
+    }
+
+    .btn-contact-outline {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-contact-outline:hover {
+      background-color: rgba(255, 255, 255, 0.16);
+      border-color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    .contact-details-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-detail-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-detail-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #93C5FD;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-detail-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(255, 255, 255, 0.65);
+      margin-bottom: 3px;
+    }
+
+    .contact-detail-value {
+      font-size: 1rem;
+      font-weight: 500;
+      color: #FFFFFF;
+      word-break: break-word;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--bg-secondary);
+      border-top: 1px solid var(--border-light);
+      padding: 48px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .footer-identity h3 {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      color: var(--navy-deep);
+      margin-bottom: 4px;
+    }
+
+    .footer-identity p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .footer-right {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .footer-copy {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--navy-deep);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .back-to-top:hover {
+      background-color: var(--navy-deep);
+      color: #FFFFFF;
+      border-color: var(--navy-deep);
+      transform: translateY(-2px);
+    }
+
+    /* Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero-animate {
+      animation: heroFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .hero-visual-animate {
+      animation: heroScaleIn 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes heroFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes heroScaleIn {
+      from {
+        opacity: 0;
+        transform: scale(0.95) translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    /* Toast Notification for Copy Email */
+    .toast {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      background-color: var(--navy-deep);
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 500;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 2000;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Accessibility: Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+      .hero-visual {
+        order: -1;
+        justify-content: flex-start;
+      }
+      .portrait-frame {
+        max-width: 300px;
+        aspect-ratio: 1 / 1;
+      }
+      .focus-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .two-col-editorial {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 76px 0;
+      }
+      .nav-links {
+        display: none;
+      }
+      .menu-toggle {
+        display: flex;
+      }
+      .skills-grid,
+      .work-grid,
+      .strengths-grid,
+      .timeline-duties {
+        grid-template-columns: 1fr;
+      }
+      .languages-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .timeline-meta {
+        align-items: flex-start;
+      }
+      .contact-wrapper {
+        padding: 40px 28px;
+      }
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .footer-right {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 18px;
+      }
+      .focus-grid {
+        grid-template-columns: 1fr;
+      }
+      .languages-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-actions,
+      .contact-actions {
+        flex-direction: column;
+        width: 100%;
+      }
+      .btn {
+        width: 100%;
+      }
+      .timeline {
+        padding-left: 26px;
+      }
+      .timeline-marker {
+        left: -26px;
+      }
+      .timeline-card,
+      .skill-category-card,
+      .work-card,
+      .focus-card {
+        padding: 24px 20px;
+      }
+      .cert-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#top" class="nav-brand" aria-label="Nizamudeen Fassaludeen Home">
+        <span class="nav-brand-monogram">NF</span>
+        <span>Nizamudeen</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#focus" class="nav-link">Focus</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#career" class="nav-link">Career</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="hamburger-lines">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="#focus" class="mobile-nav-link">Focus</a></li>
+      <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+      <li><a href="#education" class="mobile-nav-link">Education</a></li>
+      <li><a href="#work" class="mobile-nav-link">Work</a></li>
+      <li><a href="#career" class="mobile-nav-link">Career</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-menu-footer">
+      <p>Nizamudeen Fassaludeen</p>
+      <p>Telecom & IT Engineer • Dubai, UAE</p>
+    </div>
+  </aside>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content hero-animate">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            <span>Associate Engineer • Etisalat, Sharjah • Dubai, UAE</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-name">NIZAMUDEEN FASSALUDEEN</h1>
+          <p class="hero-designation">Telecom & IT Engineer</p>
+          <p class="hero-sub-designation">Networking Specialist  |  Python  |  Artificial Intelligence  |  AI Agents</p>
+
+          <p class="hero-intro">
+            Experienced Telecom & IT Engineer with 16+ years of expertise in telecommunications infrastructure, enterprise networking, IT systems administration and technical operations. Combining extensive industry experience with modern capabilities in Python programming, Artificial Intelligence and AI Agent technologies.
+          </p>
+
+          <div class="hero-highlights">
+            <span class="highlight-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              16+ Years of Experience
+            </span>
+            <span class="highlight-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              Telecommunications Engineering
+            </span>
+            <span class="highlight-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              Enterprise Networking
+            </span>
+            <span class="highlight-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              IT Infrastructure
+            </span>
+            <span class="highlight-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              Python & Artificial Intelligence
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#focus" class="btn btn-primary">
+              <span>Explore My Expertise</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get In Touch</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-visual-animate">
+          <div class="portrait-frame" role="img" aria-label="Nizamudeen Fassaludeen Professional Monogram Card">
+            <div class="portrait-inner">
+              <div class="portrait-monogram-circle" aria-hidden="true">NF</div>
+              <p class="portrait-caption-name">Nizamudeen Fassaludeen</p>
+              <p class="portrait-caption-role">Telecom & IT Engineer</p>
+              <div class="portrait-meta-bar">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Dubai, United Arab Emirates</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus Section -->
+    <section id="focus" aria-labelledby="focus-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Core Focus</span>
+          <h2 id="focus-heading" class="section-title">Turning Technology Into Reliable Solutions</h2>
+          <p class="section-subtitle">
+            Delivering resilient telecommunications networks, structured enterprise IT environments, and coordinated technical operations backed by over sixteen years of hands-on engineering execution.
+          </p>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card reveal">
+            <div>
+              <div class="focus-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"/></svg>
+              </div>
+              <h3>Telecommunications Infrastructure</h3>
+              <p>Experience in FTTH architecture, GPON technology, fiber optic networks, FDH implementation and ONT installation.</p>
+            </div>
+          </article>
+
+          <article class="focus-card reveal">
+            <div>
+              <div class="focus-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              </div>
+              <h3>Enterprise Networking</h3>
+              <p>Experience in Cisco routing and switching, LAN, WAN, WLAN, TCP/IP and network infrastructure.</p>
+            </div>
+          </article>
+
+          <article class="focus-card reveal">
+            <div>
+              <div class="focus-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <h3>IT Systems Administration</h3>
+              <p>Knowledge of Windows Server, Active Directory, Exchange Server, DHCP, DNS and system maintenance.</p>
+            </div>
+          </article>
+
+          <article class="focus-card reveal">
+            <div>
+              <div class="focus-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>Network Security</h3>
+              <p>Experience with Fortinet firewall administration, VPN configuration and network security support.</p>
+            </div>
+          </article>
+
+          <article class="focus-card reveal">
+            <div>
+              <div class="focus-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <h3>Technical Operations</h3>
+              <p>Experience in technical coordination, workload management, technician scheduling, service activation and troubleshooting.</p>
+            </div>
+          </article>
+
+          <article class="focus-card reveal">
+            <div>
+              <div class="focus-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3>Artificial Intelligence & Programming</h3>
+              <p>Additional capabilities in Python programming, Artificial Intelligence and working with AI Agents.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Expertise</span>
+          <h2 id="skills-heading" class="section-title">Tools & Capabilities</h2>
+          <p class="section-subtitle">
+            A comprehensive technical toolkit spanning optical telecommunications, enterprise networking, server administration, security gateways, and modern AI workflows.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1 -->
+          <div class="skill-category-card reveal">
+            <div class="skill-cat-header">
+              <h3 class="skill-cat-title">Networking</h3>
+              <span class="skill-cat-badge">Infrastructure</span>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Cisco Routing & Switching</span>
+              <span class="skill-tag">LAN / WAN / WLAN</span>
+              <span class="skill-tag">TCP/IP</span>
+              <span class="skill-tag">IP Addressing</span>
+              <span class="skill-tag">DHCP</span>
+              <span class="skill-tag">DNS</span>
+              <span class="skill-tag">Network Troubleshooting</span>
+              <span class="skill-tag">VPN Configuration</span>
+              <span class="skill-tag">Wireless Networking</span>
+            </div>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="skill-category-card reveal">
+            <div class="skill-cat-header">
+              <h3 class="skill-cat-title">Telecommunications</h3>
+              <span class="skill-cat-badge">Fiber & Optical</span>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">FTTH Network Architecture</span>
+              <span class="skill-tag">GPON Technology</span>
+              <span class="skill-tag">Fiber Optic Installation</span>
+              <span class="skill-tag">Fiber Optic Splicing</span>
+              <span class="skill-tag">Fiber Distribution Hub (FDH)</span>
+              <span class="skill-tag">Optical Network Terminal (ONT)</span>
+              <span class="skill-tag">OSP / ISP Maintenance</span>
+              <span class="skill-tag">Fiber Testing & Commissioning</span>
+              <span class="skill-tag">OTDR Testing</span>
+              <span class="skill-tag">Optical Power Meter</span>
+              <span class="skill-tag">Light Source Testing</span>
+            </div>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="skill-category-card reveal">
+            <div class="skill-cat-header">
+              <h3 class="skill-cat-title">System Administration</h3>
+              <span class="skill-cat-badge">Servers</span>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Windows Server 2012</span>
+              <span class="skill-tag">Active Directory</span>
+              <span class="skill-tag">Group Policy Implementation</span>
+              <span class="skill-tag">DHCP Server Configuration</span>
+              <span class="skill-tag">WSUS</span>
+              <span class="skill-tag">Exchange Server 2013</span>
+              <span class="skill-tag">Data Backup</span>
+              <span class="skill-tag">Disaster Recovery</span>
+              <span class="skill-tag">Hardware & Software Maintenance</span>
+            </div>
+          </div>
+
+          <!-- Category 4 -->
+          <div class="skill-category-card reveal">
+            <div class="skill-cat-header">
+              <h3 class="skill-cat-title">Network Security & IT Support</h3>
+              <span class="skill-cat-badge">Operations</span>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Fortinet Firewall Administration</span>
+              <span class="skill-tag">FortiGate</span>
+              <span class="skill-tag">FortiManager</span>
+              <span class="skill-tag">VPN</span>
+              <span class="skill-tag">VoIP</span>
+              <span class="skill-tag">SIP Gateways</span>
+              <span class="skill-tag">Network Printers</span>
+              <span class="skill-tag">Print Servers</span>
+              <span class="skill-tag">Remote Desktop Support</span>
+              <span class="skill-tag">Hardware Troubleshooting</span>
+              <span class="skill-tag">Software Installation</span>
+            </div>
+          </div>
+
+          <!-- Category 5: Python & AI -->
+          <div class="skill-category-card featured-ai reveal">
+            <div class="skill-cat-header">
+              <h3 class="skill-cat-title">Python & Artificial Intelligence</h3>
+              <span class="skill-cat-badge">Emerging Capabilities</span>
+            </div>
+            <p class="skill-cat-desc">
+              Expanding beyond traditional IT infrastructure through Python programming, Artificial Intelligence and practical experience working with AI Agents. Interested in applying emerging AI technologies to intelligent solutions and modern technical workflows.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-tag">Python Programming</span>
+              <span class="skill-tag">Artificial Intelligence (AI)</span>
+              <span class="skill-tag">Working with AI Agents</span>
+              <span class="skill-tag">AI Agent Platforms and Tools</span>
+              <span class="skill-tag">AI-Assisted Problem Solving</span>
+              <span class="skill-tag">AI Tools and Applications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Professional Training Section -->
+    <section id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="two-col-editorial">
+          <!-- Academic Journey -->
+          <div class="reveal">
+            <div class="section-header" style="margin-bottom: 32px;">
+              <span class="section-eyebrow">Education</span>
+              <h2 id="education-heading" class="section-title">Academic Journey</h2>
+            </div>
+
+            <div class="edu-stack">
+              <div class="edu-card">
+                <h3 class="edu-degree">BCA – Bachelor of Computer Applications</h3>
+                <p class="edu-stream">Computer Applications & Information Technology</p>
+              </div>
+
+              <div class="edu-card">
+                <h3 class="edu-degree">Pre-Degree – Science</h3>
+                <p class="edu-stream">Higher Secondary Science Foundation</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professional Training & Certifications -->
+          <div class="reveal">
+            <div class="section-header" style="margin-bottom: 32px;">
+              <span class="section-eyebrow">Credentials</span>
+              <h2 class="section-title">Professional Training & Certifications</h2>
+            </div>
+
+            <div class="cert-list">
+              <div class="cert-item">
+                <span class="cert-name">Cisco Certified Network Associate (CCNA)</span>
+                <span class="cert-status credential">Certification</span>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-name">Cisco Certified Network Professional (CCNP)</span>
+                <span class="cert-status">Training Completed</span>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-name">FortiGate Administrator (NSE-4)</span>
+                <span class="cert-status">Training Completed</span>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-name">FortiManager Administrator (NSE-4)</span>
+                <span class="cert-status">Training Completed</span>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-name">Microsoft Certified Systems Engineer – Server 2012 & Exchange 2013</span>
+                <span class="cert-status">Training Completed</span>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-name">Comprehensive Training in Fiber Optic Networks</span>
+                <span class="cert-status">Training Completed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Domains of Execution</span>
+          <h2 id="work-heading" class="section-title">Professional Work & Technical Operations</h2>
+          <p class="section-subtitle">
+            Core technical workstreams spanning telecommunications field deployment, enterprise network operations, systems administration, and modern AI workflows.
+          </p>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card reveal">
+            <span class="work-number">01</span>
+            <h3>FTTH & GPON Infrastructure</h3>
+            <p>Fiber optic deployment, FTTH network support, GPON architecture, installation, testing and maintenance.</p>
+          </article>
+
+          <article class="work-card reveal">
+            <span class="work-number">02</span>
+            <h3>Enterprise Network Operations</h3>
+            <p>Router, switch, firewall, wireless networking, LAN/WAN and infrastructure troubleshooting.</p>
+          </article>
+
+          <article class="work-card reveal">
+            <span class="work-number">03</span>
+            <h3>IT Systems & Technical Support</h3>
+            <p>Server administration, Active Directory, Exchange Server, hardware troubleshooting and end-user support.</p>
+          </article>
+
+          <article class="work-card reveal">
+            <span class="work-number">04</span>
+            <h3>Telecom Field Operations</h3>
+            <p>Technician scheduling, customer appointments, service activation, contractor coordination and operational reporting.</p>
+          </article>
+
+          <article class="work-card reveal">
+            <span class="work-number">05</span>
+            <h3>Python & AI Technologies</h3>
+            <p>Python programming, Artificial Intelligence and working with AI Agents.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Section -->
+    <section id="career" aria-labelledby="career-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career Progression</span>
+          <h2 id="career-heading" class="section-title">Experience That Builds Reliability</h2>
+          <p class="section-subtitle">
+            Over 16 years of progressive engineering and technical leadership across telecommunications operations, fiber optic infrastructure, and enterprise IT support.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Experience 1 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-company">ETISALAT</h3>
+                  <p class="timeline-role">Associate Engineer</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="timeline-date">December 2014 – Present</span>
+                  <span class="timeline-location">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Sharjah, UAE
+                  </span>
+                </div>
+              </div>
+              <ul class="timeline-duties">
+                <li>Prioritize and monitor technicians' schedules.</li>
+                <li>Coordinate customer appointments and field activities.</li>
+                <li>Manage daily technician workloads.</li>
+                <li>Schedule service activities through WFMS.</li>
+                <li>Monitor service activation activities.</li>
+                <li>Generate daily reports tracking technician performance.</li>
+                <li>Reallocate tasks to optimize daily schedules.</li>
+                <li>Coordinate contractors for OSP, ISP, FAN, ISD and ISM works.</li>
+                <li>Ensure service requests and dockets are completed within agreed OLAs.</li>
+                <li>Monitor scheduled activities and maintain service quality.</li>
+                <li>Support customer satisfaction and operational efficiency.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Experience 2 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-company">Al Rostamani Communications LLC</h3>
+                  <p class="timeline-role">Telecommunications Engineer</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="timeline-date">March 2010 – 2013</span>
+                  <span class="timeline-location">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Dubai, UAE
+                  </span>
+                </div>
+              </div>
+              <ul class="timeline-duties">
+                <li>Supported Etisalat FTTH architecture.</li>
+                <li>Worked with GPON technology.</li>
+                <li>Fiber optic installation and termination.</li>
+                <li>Fiber optic splicing.</li>
+                <li>Outside Plant maintenance.</li>
+                <li>Fiber network testing and commissioning.</li>
+                <li>Maintenance of existing fiber infrastructure.</li>
+                <li>Telecommunications equipment installation.</li>
+                <li>Technical team coordination.</li>
+                <li>OTDR and optical power testing.</li>
+                <li>Site meetings and surveys.</li>
+                <li>Technical training support.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Experience 3 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-company">I Lead InfoTech</h3>
+                  <p class="timeline-role">Technical Support Engineer</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="timeline-date">July 2007 – November 2009</span>
+                  <span class="timeline-location">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    India
+                  </span>
+                </div>
+              </div>
+              <ul class="timeline-duties">
+                <li>Level 1 technical support.</li>
+                <li>Escalation support for networking devices.</li>
+                <li>Router and switch configuration.</li>
+                <li>Wireless access point support.</li>
+                <li>IP camera configuration.</li>
+                <li>VoIP and SIP gateway support.</li>
+                <li>Network printer and print server configuration.</li>
+                <li>TCP/IP troubleshooting.</li>
+                <li>VPN and remote desktop support.</li>
+                <li>Hardware and software troubleshooting.</li>
+                <li>Wired and wireless networking support.</li>
+                <li>Firewall and gateway troubleshooting.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Profile & Languages Section -->
+    <section id="profile" aria-labelledby="profile-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Professional Strengths</span>
+          <h2 id="profile-heading" class="section-title">Beyond Technical Expertise</h2>
+          <p class="section-subtitle">
+            Operational leadership, multicultural collaboration, and customer-focused execution developed across high-availability telecommunications environments.
+          </p>
+        </div>
+
+        <div class="strengths-grid reveal">
+          <div class="strength-item">
+            <span class="strength-check" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="strength-text">16+ years of experience in telecommunications and technical support</span>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-check" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="strength-text">Strong networking and infrastructure troubleshooting knowledge</span>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-check" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="strength-text">Technical team coordination</span>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-check" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="strength-text">Leadership and communication</span>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-check" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="strength-text">Ability to work under pressure</span>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-check" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="strength-text">Multicultural working environment experience</span>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-check" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="strength-text">Customer satisfaction</span>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-check" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="strength-text">Achievement and results orientation</span>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-check" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="strength-text">Adaptability and continuous improvement</span>
+          </div>
+
+          <div class="strength-item">
+            <span class="strength-check" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="strength-text">Operational management</span>
+          </div>
+        </div>
+
+        <!-- Languages -->
+        <div class="languages-panel reveal">
+          <h3 class="languages-title">Languages</h3>
+          <div class="languages-grid">
+            <div class="lang-card">
+              <p class="lang-name">English</p>
+              <p class="lang-level">Read, Write & Speak</p>
+            </div>
+            <div class="lang-card">
+              <p class="lang-name">Malayalam</p>
+              <p class="lang-level">Read, Write & Speak</p>
+            </div>
+            <div class="lang-card">
+              <p class="lang-name">Hindi</p>
+              <p class="lang-level">Speak</p>
+            </div>
+            <div class="lang-card">
+              <p class="lang-name">Tamil</p>
+              <p class="lang-level">Speak</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-wrapper reveal">
+          <div class="contact-grid">
+            <div>
+              <span class="contact-eyebrow">Get In Touch</span>
+              <h2 id="contact-heading" class="contact-title">Let's Connect.</h2>
+              <p class="contact-desc">
+                Open to professional opportunities, technical collaborations and meaningful conversations in telecommunications, IT infrastructure and emerging technologies.
+              </p>
+
+              <div class="contact-actions">
+                <a href="tel:+971554766149" class="btn btn-contact-light">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>Call Now</span>
+                </a>
+                <a href="mailto:Nizamudeen.f@gmail.com" class="btn btn-contact-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <span>Email Me</span>
+                </a>
+                <button type="button" class="btn btn-contact-outline" id="copyEmailBtn" data-email="Nizamudeen.f@gmail.com">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span id="copyEmailText">Copy Email</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-details-card">
+              <div class="contact-detail-row">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Phone</p>
+                  <a href="tel:+971554766149" class="contact-detail-value">+971 554766149</a>
+                </div>
+              </div>
+
+              <div class="contact-detail-row">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Email</p>
+                  <a href="mailto:Nizamudeen.f@gmail.com" class="contact-detail-value">Nizamudeen.f@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-detail-row">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Location</p>
+                  <p class="contact-detail-value">Dubai, UAE</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-identity">
+        <h3>Nizamudeen Fassaludeen</h3>
+        <p>Telecom & IT Engineer • Dubai, UAE</p>
+      </div>
+
+      <div class="footer-right">
+        <p class="footer-copy">© 2026 Nizamudeen Fassaludeen. All Rights Reserved.</p>
+        <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#93C5FD" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+    <span>Email address copied to clipboard</span>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const navbar = document.getElementById('navbar');
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuBackdrop = document.getElementById('menuBackdrop');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+      const desktopNavLinks = document.querySelectorAll('.nav-link');
+      const sections = document.querySelectorAll('main section[id]');
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+      const copyEmailText = document.getElementById('copyEmailText');
+      const toast = document.getElementById('toast');
+      const backToTopBtn = document.getElementById('backToTop');
+
+      // Sticky Header Scroll State
+      function handleNavbarScroll() {
+        if (window.scrollY > 24) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      }
+
+      window.addEventListener('scroll', handleNavbarScroll, { passive: true });
+      handleNavbarScroll();
+
+      // Mobile Navigation Drawer
+      function openMobileMenu() {
+        menuToggle.classList.add('open');
+        mobileMenu.classList.add('open');
+        menuBackdrop.classList.add('open');
+        menuToggle.setAttribute('aria-expanded', 'true');
+        mobileMenu.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeMobileMenu() {
+        menuToggle.classList.remove('open');
+        mobileMenu.classList.remove('open');
+        menuBackdrop.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        mobileMenu.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = mobileMenu.classList.contains('open');
+        if (isOpen) {
+          closeMobileMenu();
+        } else {
+          openMobileMenu();
+        }
+      });
+
+      menuBackdrop.addEventListener('click', closeMobileMenu);
+
+      mobileNavLinks.forEach(function (link) {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+          closeMobileMenu();
+        }
+      });
+
+      // Active Section Highlighting on Scroll
+      function updateActiveNavLink() {
+        const scrollPosition = window.scrollY + 140;
+
+        sections.forEach(function (section) {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.offsetHeight;
+          const sectionId = section.getAttribute('id');
+
+          if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+            desktopNavLinks.forEach(function (link) {
+              link.classList.toggle('active', link.getAttribute('href') === '#' + sectionId);
+            });
+            mobileNavLinks.forEach(function (link) {
+              link.classList.toggle('active', link.getAttribute('href') === '#' + sectionId);
+            });
+          }
+        });
+      }
+
+      window.addEventListener('scroll', updateActiveNavLink, { passive: true });
+      updateActiveNavLink();
+
+      // Scroll-Triggered Reveal Animations
+      const revealElements = document.querySelectorAll('.reveal');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealElements.forEach(function (el) {
+          el.classList.add('visible');
+        });
+      } else {
+        const revealObserver = new IntersectionObserver(
+          function (entries, observer) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          {
+            threshold: 0.12,
+            rootMargin: '0px 0px -40px 0px'
+          }
+        );
+
+        revealElements.forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      }
+
+      // Copy Email to Clipboard
+      let toastTimeout;
+
+      function showToast() {
+        clearTimeout(toastTimeout);
+        toast.classList.add('show');
+        copyEmailText.textContent = 'Copied!';
+        toastTimeout = setTimeout(function () {
+          toast.classList.remove('show');
+          copyEmailText.textContent = 'Copy Email';
+        }, 2600);
+      }
+
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener('click', function () {
+          const email = copyEmailBtn.getAttribute('data-email');
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(showToast).catch(function () {
+              fallbackCopyText(email);
+            });
+          } else {
+            fallbackCopyText(email);
+          }
+        });
+      }
+
+      function fallbackCopyText(text) {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          showToast();
+        } catch (err) {
+          // Silent fallback
+        }
+        document.body.removeChild(tempInput);
+      }
+
+      // Back to Top Interaction
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener('click', function () {
+          window.scrollTo({
+            top: 0,
+            behavior: prefersReducedMotion ? 'auto' : 'smooth'
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
